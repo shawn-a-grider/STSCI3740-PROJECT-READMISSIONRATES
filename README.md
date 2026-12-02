@@ -13,3 +13,5 @@ For loading the cleaned data into an R script for analyzing data, use
 library(here)
 source(here("data","get_data.R"))
 ```
+
+The data can then be called as "df," which is type dataframe in R
