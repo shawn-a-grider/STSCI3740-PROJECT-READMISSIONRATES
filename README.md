@@ -14,4 +14,4 @@ library(here)
 source(here("data","get_data.R"))
 ```
 
-The data can then be called as "df," which is type dataframe in R
+The data can then be called as $df$ which is type dataframe in R
