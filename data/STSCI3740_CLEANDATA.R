@@ -33,6 +33,17 @@ process_diabetes_data <- function(data1, data2) {
   
   df <- df[-rm_rows, ]
   
+  
+  remove_expired <- function(df) {
+
+    expired_ids <- c(11, 13, 14, 19, 20, 21)
+    df <- df[!(df$discharge_disposition_id %in% expired_ids), ]
+    return(df)
+  }
+  
+  df <- remove_expired(df)
+  
+  
   cols <- names(df)
   rm_cols <- c()
   for (j in 1:ncol(df)){

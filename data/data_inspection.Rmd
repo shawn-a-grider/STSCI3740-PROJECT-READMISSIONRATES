@@ -1,0 +1,44 @@
+```{r}
+library(here)
+source(here("data","get_data.R"))
+```
+
+```{r}
+names(df) 
+head(df) 
+str(df) 
+```
+
+```{r}
+path <- "diabetes+130-us+hospitals+for+years+1999-2008/diabetic_data.csv"
+original_df <- read.csv(path)
+original_df <- data.frame(original_df)
+names(original_df)
+head(original_df)
+str(original_df)
+```
+
+
+```{r}
+cat("Original rows:", nrow(original_df), "Cols:", ncol(original_df), "\n")
+cat("Cleaned rows:", nrow(df), "Cols:", ncol(df), "\n")
+cat("Difference in rows:",nrow(original_df) - nrow(df),"\n")
+cat("Difference in cols:",ncol(original_df) - ncol(df),"\n")
+```
+
+```{r}
+table(original_df$readmitted)
+prop.table(table(original_df$readmitted)) * 100
+table(df$readmitted)
+prop.table(table(df$readmitted)) * 100
+```
+
+```{r}
+cat("Total encounters:", nrow(original_df), "\n")
+cat("Unique patients:", length(unique(original_df$patient_nbr)), "\n")
+```
+
+```{r}
+expired_ids <- c(11, 13, 14, 19, 20, 21)
+sum(original_df$discharge_disposition_id %in% expired_ids)
+```
