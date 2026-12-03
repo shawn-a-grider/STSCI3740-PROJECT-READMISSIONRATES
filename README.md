@@ -7,6 +7,12 @@ Install the dependencies with
 Rscript install_packages.R
 ```
 
+For working in the project first use
+
+```bash
+open STSCI3740-PROJECT-READMISSIONRATES.Rproj
+```
+
 For loading the cleaned data into an R script for analyzing data, use 
 
 ```
