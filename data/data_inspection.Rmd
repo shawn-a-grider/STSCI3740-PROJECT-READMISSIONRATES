@@ -42,3 +42,40 @@ cat("Unique patients:", length(unique(original_df$patient_nbr)), "\n")
 expired_ids <- c(11, 13, 14, 19, 20, 21)
 sum(original_df$discharge_disposition_id %in% expired_ids)
 ```
+
+```{r}
+names(original_df)
+```
+```{r}
+unique(original_df$diabetesMed)
+```
+
+```{r}
+library(dplyr)
+raw_metadata <- data.frame(
+  col = names(original_df),
+  dtype = sapply(original_df, class),
+  how_many_unique = sapply(original_df, n_distinct)
+)
+
+print(raw_metadata)
+
+```
+
+```{r}
+
+summarize(
+  df,
+  total_encounters = n(),
+  avg_days_in_hospital = mean(time_in_hospital),
+  avg_lab_procedures = mean(num_lab_procedures),
+  avg_medications = mean(num_medications),
+  avg_diagnoses = mean(number_diagnoses)
+)
+
+
+```
+
+
+
+

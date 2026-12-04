@@ -1,7 +1,7 @@
 library(glmnet)
 library(here)
 source(here("data","get_data.R"))
-source(here("analysis","make_matrix.R"))
+jsource(here("analysis","make_matrix.R"))
 
 
 X <- matrix_data(df)
