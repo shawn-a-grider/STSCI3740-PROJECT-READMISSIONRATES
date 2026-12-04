@@ -99,13 +99,14 @@ process_diabetes_data <- function(data1, data2) {
     }
   }
   
-  rm_new_cols <- c("encounter_id", "patient_nbr", "admission_type_id", "discharge_position_id", "admission_source_id","race", "diag_1", "diag_2", "diag_3" )
+  rm_new_cols <- c("encounter_id", "patient_nbr", "admission_type_id", "discharge_disposition_id", "admission_source_id","race", "diag_1", "diag_2", "diag_3" )
   df <- df[, !names(df) %in% rm_new_cols]
   
   return(df)
 }
 
 df <- process_diabetes_data(data1, data2)
+
 
 
 
