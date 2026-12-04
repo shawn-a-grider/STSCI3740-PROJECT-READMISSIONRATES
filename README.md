@@ -1,6 +1,16 @@
 # STSCI3740-PROJECT-READMISSIONRATES
 "US Hospital data. The goal is to predict the patient readmission. A detailed description of the data is in the UCI website. https://archive.ics.uci.edu/dataset/296/diabetes+130-us+hospitals+for+years+1999-2008"
 
+1: get started quick for mac os
+```bash
+git clone https://github.com/shawn-a-grider/STSCI3740-PROJECT-READMISSIONRATES
+cd STSCI3740-PROJECT-READMISSIONRATES
+Rscript install_packages.R
+open STSCI3740-PROJECT-READMISSIONRATES.Rproj
+```
+
+
+2:
 clone 
 ```bash
 git clone https://github.com/shawn-a-grider/STSCI3740-PROJECT-READMISSIONRATES
