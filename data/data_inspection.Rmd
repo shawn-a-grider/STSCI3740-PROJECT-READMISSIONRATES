@@ -82,4 +82,11 @@ unique(df$readmitted)
 ```
 
 
+```{r}
+nrow(original_df)
+nrow(df)
 
+ncol(original_df)
+ncol(df)
+
+```
