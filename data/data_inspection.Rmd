@@ -75,7 +75,11 @@ summarize(
 
 
 ```
+```{r}
 
+unique(df$readmitted)
+
+```
 
 
 
